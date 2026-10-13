@@ -1,0 +1,21 @@
+{
+  "id": "case532",
+  "website_id": 8882,
+  "title": "360沉浸式马鞭草花海微观全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8882",
+  "image": "",
+  "prompt": {
+    "_raw_prompt": "本提示词专为2:1 Equirectangular全景生成设计，采用低视角微观节点，完美还原无缝闭合的紫色马鞭草花田 。通过精确锁顶（天顶柔光渐变）与接地（地底自然根系），彻底避免极点畸变与设备阴影，呈现出通透、自然的沉浸式花海空间 。"
+  },
+  "website_published_at": "2026-10-08T22:36:56",
+  "website_updated_at": "2026-10-08T22:41:02",
+  "synced_at": "2026-10-13T05:41:49Z"
+}

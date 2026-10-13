@@ -5178,5 +5178,25 @@
     "website_updated_at": "2026-10-08T23:57:38",
     "website_published_at": "2026-10-08T23:56:20",
     "synced_at": "2026-10-09T04:48:05Z"
+  },
+  "8921": {
+    "case_id": "case531",
+    "title": "【360全景】山巅朝阳与孤独旅人",
+    "model": "GPT Image",
+    "category": "人物",
+    "image_url": null,
+    "website_updated_at": "2026-10-13T12:19:25",
+    "website_published_at": "2026-10-13T12:15:48",
+    "synced_at": "2026-10-13T05:41:02Z"
+  },
+  "8882": {
+    "case_id": "case532",
+    "title": "360沉浸式马鞭草花海微观全景",
+    "model": "GPT Image",
+    "category": "花",
+    "image_url": null,
+    "website_updated_at": "2026-10-08T22:41:02",
+    "website_published_at": "2026-10-08T22:36:56",
+    "synced_at": "2026-10-13T05:41:49Z"
   }
 }

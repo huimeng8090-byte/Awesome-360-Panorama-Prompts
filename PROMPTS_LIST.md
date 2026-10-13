@@ -1,6 +1,6 @@
 # 全部提示词列表 / Full Prompts List
 
-共 518 个提示词 / Total 518 prompts
+共 520 个提示词 / Total 520 prompts
 
 | ID | 标题 | 提示词 JSON | 预览图片 |
 |:---|:---|:---|:---:|
@@ -522,3 +522,5 @@
 | case528 | 暮光遗迹：全景火山口与石像群 360 全景图 | [查看](prompts/case528.json) | [预览](images/case528/output.jpg) |
 | case529 | 蔚蓝之境：360热带环礁高空全景 | [查看](prompts/case529.json) | [预览](images/case529/output.jpg) |
 | case530 | 【360全景】日光花丛与微观斑蝶 | [查看](prompts/case530.json) | [预览](images/case530/output.jpg) |
+| case531 | 【360全景】山巅朝阳与孤独旅人 | [查看](prompts/case531.json) | [预览](images/case531/output.jpg) |
+| case532 | 360沉浸式马鞭草花海微观全景 | [查看](prompts/case532.json) | [预览](images/case532/output.jpg) |
