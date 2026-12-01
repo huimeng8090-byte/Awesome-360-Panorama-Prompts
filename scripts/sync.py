@@ -128,8 +128,20 @@ def fetch_categories() -> dict:
     return CAT_MAP
 
 
+def _apply_upyun_suffix(url: str) -> str:
+    """又拍云图片必须带 !diysq 处理后缀才能下载，裸 URL 一律 403。"""
+    if not url:
+        return url
+    if "youpai.diysq.com" not in url:
+        return url
+    # 已带感叹号处理参数（如 !diysq）则不重复添加
+    if "!" in url.split("/")[-1]:
+        return url
+    return url + "!diysq"
+
+
 def fetch_image_url(media_id: int) -> str | None:
-    """通过 media ID 获取又拍云原图 URL。"""
+    """通过 media ID 获取又拍云原图 URL（自动补 !diysq 防盗链后缀）。"""
     if not media_id:
         return None
     media = wp_get(f"media/{media_id}", {"_fields": "source_url,media_details"})
@@ -137,12 +149,12 @@ def fetch_image_url(media_id: int) -> str | None:
         return None
     url = media.get("source_url")
     if url:
-        return url
+        return _apply_upyun_suffix(url)
     # 回退：从 sizes 中取最大尺寸
     sizes = (media.get("media_details") or {}).get("sizes", {})
     for key in ("full", "diysq-hero", "large"):
         if key in sizes and sizes[key].get("source_url"):
-            return sizes[key]["source_url"]
+            return _apply_upyun_suffix(sizes[key]["source_url"])
     return None
 
 
@@ -165,19 +177,36 @@ def extract_prompt(content_html: str):
     """
     m = re.search(r"<pre[^>]*>(.*?)</pre>", content_html, re.DOTALL)
     if not m:
-        # 回退：早期文章的 prompt 是纯文本，以"提示词"或"提示词简介"开头
+        # 回退：纯文本正文（v3.5.5 改版后新文章无 <pre> 块，只有"提示词简介"文字）
         text = re.sub(r"<[^>]+>", " ", content_html)
         text = re.sub(r"\s+", " ", text).strip()
-        for prefix in ("提示词简介", "提示词"):
-            if text.startswith(prefix):
-                prompt_text = text[len(prefix):].strip()
-                # 取到下一个大标题前（如"核心视觉亮点解析"）
-                idx = re.search(r"(核心视觉亮点|使用说明|参数|注意事项)", prompt_text)
-                if idx:
-                    prompt_text = prompt_text[:idx.start()].strip()
-                if prompt_text:
-                    return {"_raw_prompt": prompt_text[:5000]}, prompt_text
-                break
+
+        # 去掉开头的 emoji / 装饰符号 / 中文序号（如 "🌲 ✦ 提示词简介"、"一、 提示词简介"、"📝 提示词简介"）
+        cleaned_head = re.sub(
+            r"^[\s\u3000]*[一二三四五六七八九十]+[、.．]\s*", "", text
+        )  # 中文序号
+        cleaned_head = re.sub(
+            r"^[\s\u3000]*(?:[\U0001F300-\U0001FAFF\u2600-\u27BF\uFE0F✦✧★☆•·]+[\s\u3000]*)+",
+            "", cleaned_head,
+        )  # emoji / 装饰符号
+
+        # 在开头 40 字内查找"提示词简介"或"提示词"（兼容 emoji/序号前缀）
+        head_window = cleaned_head[:40]
+        kw = re.search(r"提示词简介|提示词", head_window)
+        prompt_text = ""
+        if kw:
+            prompt_text = cleaned_head[kw.end():].strip()
+        elif cleaned_head:
+            # 完全没有关键词（如"这是一幅以..."开头）：整段作为 prompt
+            prompt_text = cleaned_head
+
+        if prompt_text:
+            # 取到下一个大标题前（如"核心视觉亮点解析"）
+            idx = re.search(r"(核心视觉亮点|使用说明|参数|注意事项)", prompt_text)
+            if idx:
+                prompt_text = prompt_text[:idx.start()].strip()
+            if prompt_text:
+                return {"_raw_prompt": prompt_text[:5000]}, prompt_text
         return None, None
     raw = re.sub(r"<[^>]+>", "", m.group(1)).strip()
     if not raw:
