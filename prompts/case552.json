@@ -1,0 +1,21 @@
+{
+  "id": "case552",
+  "website_id": 9011,
+  "title": "梦幻晨曦：布莱德湖的空灵全景与完美镜像",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9011",
+  "image": "images/case552/output.jpg",
+  "prompt": {
+    "_raw_prompt": "捕捉斯洛文尼亚布莱德湖（Lake Bled）在魔幻晨曦中的绝美全景。宁静的湖面如同一面巨镜，无缝地倒映出中心岛屿上的古老教堂、环绕的针叶林和远处的阿尔卑斯山脉。柔和的粉紫色天空与暖橙色地平线晕染出空灵而神秘的氛围。前景的湖岸草丛提供了自然边界，增强了置身其中的真实感。超高清全景摄影。"
+  },
+  "website_published_at": "2026-11-07T23:03:14",
+  "website_updated_at": "2026-11-07T23:04:30",
+  "synced_at": "2026-12-01T04:50:10Z"
+}

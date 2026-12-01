@@ -1,0 +1,21 @@
+{
+  "id": "case577",
+  "website_id": 8874,
+  "title": "《林深水漾·落樱沉浮》360度微观全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8874",
+  "image": "images/case577/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为 2:1 全景生成 打造，锁定贴地超低视角（0.1m），精准重现林荫溪流中落樱浮水的微观世界 。通过严格的球形拓扑约束，实现天顶枝桠无缝遮蔽与极地水纹自然闭合 ，呈现极致细腻的光影与倒影质感 。 ✨"
+  },
+  "website_published_at": "2026-10-08T22:04:46",
+  "website_updated_at": "2026-10-08T22:05:59",
+  "synced_at": "2026-12-01T04:53:18Z"
+}

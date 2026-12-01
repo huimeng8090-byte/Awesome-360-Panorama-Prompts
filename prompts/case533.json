@@ -1,0 +1,21 @@
+{
+  "id": "case533",
+  "website_id": 9094,
+  "title": "晨雾金光·温带针叶混交林 360 全景渲染",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9094",
+  "image": "images/case533/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在构建一个基于真实三维球形空间的 2:1 标准等距柱状投影（Equirectangular）360° 全景森林场景 。画面以 1.6 米人眼平视高度为固定观察节点，捕捉晚秋或早春黄金时刻的温带针叶混交林风貌：低角度逆光穿透林间薄雾形成强烈的丁达尔效应，同时通过严密的空间方位约束，确保天顶、地底及 360° 水平接缝处实现无缝、自然的球形闭合 。"
+  },
+  "website_published_at": "2026-12-01T12:09:49",
+  "website_updated_at": "2026-12-01T12:10:40",
+  "synced_at": "2026-12-01T04:48:05Z"
+}

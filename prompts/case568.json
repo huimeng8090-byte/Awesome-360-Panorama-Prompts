@@ -1,0 +1,21 @@
+{
+  "id": "case568",
+  "website_id": 8929,
+  "title": "未来地下城：极简赛博枢纽的对称光影",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "未来城市",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8929",
+  "image": "images/case568/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在生成一张 2:1 全景 Equirectangular 格式的未来主义地下交通枢纽。基于固定平视视角，构建严谨对称的自动扶梯与侧边阶梯。主体采用金属与玻璃材质，搭配冷蓝LED光带与穹顶矩阵灯光，营造出极具赛博朋克与工业秩序感的空间氛围。"
+  },
+  "website_published_at": "2026-10-13T15:41:21",
+  "website_updated_at": "2026-10-13T15:42:50",
+  "synced_at": "2026-12-01T04:52:14Z"
+}

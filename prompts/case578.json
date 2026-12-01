@@ -1,0 +1,21 @@
+{
+  "id": "case578",
+  "website_id": 8744,
+  "title": "阳光穿透松林｜沉浸式森林全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8744",
+  "image": "images/case578/output.jpg",
+  "prompt": {
+    "_raw_prompt": "以夏末初秋的针叶森林为核心场景，构建真实连续的三维球形自然空间。清晨暖阳从树冠侧后方斜射而入，穿透高大松树形成层次丰富的光影与光斑，地面覆盖茂密青草、低矮灌木与自然泥土，整体采用标准 2:1 全景投影 ，呈现自然、通透且具有沉浸感的森林环境。 ✦"
+  },
+  "website_published_at": "2026-09-24T23:55:24",
+  "website_updated_at": "2026-09-24T23:58:09",
+  "synced_at": "2026-12-01T04:53:25Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "case547",
+  "website_id": 9034,
+  "title": "暮色海湾浅滩与静泊渔舟 · 360 全景 HDRI 环境贴图",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9034",
+  "image": "images/case547/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为生成标准 2:1 Equirectangular（等距柱状投影）360度全景渲染纹理 而设计，构建了一个秋冬黄昏时分的宁静滨海浅湾三维球形空间 。画面以水平贯通的平直海平线为基准，严格约束左右 0° 与 360° 边缘的地理、波纹与天色无缝闭环 。空间内集成了左侧镜面浅湾与四艘逆光渔船剪影、中央弧形潮湿泥沙水岸线、右侧卵石砾石滩与砖石木桩海堤，以及天顶无缝过渡的青蓝暮空与地底自然闭合的湿润碎石滩，无任何相机或无人机实体干扰，适用于三维渲染光照、VR 虚拟场景及影视级环境贴图制作 。"
+  },
+  "website_published_at": "2026-11-24T12:52:08",
+  "website_updated_at": "2026-11-24T12:53:23",
+  "synced_at": "2026-12-01T04:49:41Z"
+}

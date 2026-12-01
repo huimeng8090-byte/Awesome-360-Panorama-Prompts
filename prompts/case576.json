@@ -1,0 +1,21 @@
+{
+  "id": "case576",
+  "website_id": 8878,
+  "title": "早春融雪林地雪滴花 360 度全景图",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8878",
+  "image": "images/case576/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在生成一张 2:1 Equirectangular 格式的 360 度全景图。采用贴地微观视角，精准还原早春森林中雪滴花破雪而出的生机画面。画面融合了晨光穿透树梢的暖意与晶莹冰雪的冷调，实现完美无缝的球面闭环拓扑。"
+  },
+  "website_published_at": "2026-10-08T22:20:12",
+  "website_updated_at": "2026-10-08T22:23:28",
+  "synced_at": "2026-12-01T04:53:12Z"
+}

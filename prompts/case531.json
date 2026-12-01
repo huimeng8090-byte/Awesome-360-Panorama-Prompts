@@ -11,11 +11,11 @@
     "360 panorama"
   ],
   "website_url": "https://www.diysq.com/archives/8921",
-  "image": "",
+  "image": "images/case531/output.jpg",
   "prompt": {
     "_raw_prompt": "本提示词旨在生成一张2:1标准等矩圆柱投影（Equirectangular）的360度全景图 。画面锁定于高山之巅，展示一名身穿橙色外套的旅人背对镜头伫立在草甸中央，远眺日出余晖与连绵山峦 。通过严密的空间拓扑约束，实现无缝的左右接缝与自然的天顶、地底过渡 。"
   },
   "website_published_at": "2026-10-13T12:15:48",
-  "website_updated_at": "2026-10-13T12:19:25",
-  "synced_at": "2026-10-13T05:41:02Z"
+  "website_updated_at": "2026-10-13T16:39:35",
+  "synced_at": "2026-12-01T04:51:42Z"
 }

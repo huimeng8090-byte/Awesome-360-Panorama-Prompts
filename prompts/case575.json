@@ -1,0 +1,21 @@
+{
+  "id": "case575",
+  "website_id": 8893,
+  "title": "林间晨光与紫娇花微距 360 全景渲染",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8893",
+  "image": "images/case575/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为生成 2:1 Equirectangular 360 度全景渲染图设计 。采用贴地超低视角，将镜头置于繁茂的花甸内部 ，精准锁定天顶光影渐变与地底泥土拓扑闭合 。以紫娇花群落为主体 ，结合自然透光的树荫与柔和焦外光斑 ，呈现无缝衔接的沉浸式自然景观 。"
+  },
+  "website_published_at": "2026-10-08T23:52:08",
+  "website_updated_at": "2026-10-08T23:53:23",
+  "synced_at": "2026-12-01T04:53:04Z"
+}

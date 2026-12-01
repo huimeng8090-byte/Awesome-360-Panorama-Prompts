@@ -1,0 +1,21 @@
+{
+  "id": "case564",
+  "website_id": 8946,
+  "title": "城市霓虹与几何美学：360度赛博朋克夜景全景图解析",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "科幻场景",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8946",
+  "image": "images/case564/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本全景方案基于严格的 360 度全景球面拓扑规范（Equirectangular 2:1 投影）构建 ，精准锁定 1.5 米人眼平视虚拟观察节点 。通过对现代曲面建筑、垂直发光灯柱及湿润石材地面的精细化空间刻画，完美呈现出无畸变、无接缝的沉浸式未来都市夜景空间 。"
+  },
+  "website_published_at": "2026-10-13T16:55:41",
+  "website_updated_at": "2026-10-13T16:58:08",
+  "synced_at": "2026-12-01T04:51:33Z"
+}

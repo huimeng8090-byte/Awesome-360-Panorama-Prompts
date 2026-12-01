@@ -1,0 +1,21 @@
+{
+  "id": "case546",
+  "website_id": 9039,
+  "title": "雾霭暮光下的浅水孤树与惊鸟",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9039",
+  "image": "images/case546/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在构建一个连续、无缝的360度球形虚拟空间，呈现秋末冬初黄昏时分的极简自然荒原景观 。画面以低饱和度的莫兰迪色系为基调，通过隐蔽的地平线漫射光影，勾勒出雾面浅水中孤立枯树与散飞鸟群的静谧剪影，营造出空灵、深邃且富有诗意的沉浸式全景视觉体验 。"
+  },
+  "website_published_at": "2026-11-24T12:57:36",
+  "website_updated_at": "2026-11-24T13:02:00",
+  "synced_at": "2026-12-01T04:49:35Z"
+}

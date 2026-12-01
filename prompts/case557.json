@@ -1,0 +1,21 @@
+{
+  "id": "case557",
+  "website_id": 8986,
+  "title": "金色时刻：日落海岸线 360 度全景视觉",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8986",
+  "image": "images/case557/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为 2:1 全景渲染设计 ，精准捕捉黄金时刻下的海岸自然风光 。通过锁定人眼平视视角与无缝闭环拓扑 ，呈现起伏海浪、潮湿沙滩镜面反光与满天金橙色晚霞的壮阔场景 。严格排除极点畸变与设备倒影 ，可完美应用于 VR 全景展示与高清晰度空间场景生成 。"
+  },
+  "website_published_at": "2026-11-03T23:17:10",
+  "website_updated_at": "2026-11-03T23:19:30",
+  "synced_at": "2026-12-01T04:50:44Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "case561",
+  "website_id": 8959,
+  "title": "未来极简科技感 360 全景空间视觉解析与提示词方案",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "未来城市",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8959",
+  "image": "images/case561/output.jpg",
+  "prompt": {
+    "_raw_prompt": "：本方案基于标准的 2:1 等距圆柱投影（Equirectangular）规范，专为 GPT Image-2、Flux 及 Gemini Image 等主流生图模型设计。它完美锁定三维球形空间拓扑，呈现出一个融合了高光抛光材质与冷色调线性光带的未来主义极简科技走廊，实现 360 度无缝环视与极致的通透感 。"
+  },
+  "website_published_at": "2026-10-19T23:41:02",
+  "website_updated_at": "2026-10-19T23:43:02",
+  "synced_at": "2026-12-01T04:51:15Z"
+}

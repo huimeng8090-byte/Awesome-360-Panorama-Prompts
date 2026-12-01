@@ -1,0 +1,21 @@
+{
+  "id": "case549",
+  "website_id": 9024,
+  "title": "《冬湖暮色·金雪映岸》360度冬日湖畔日落全景图",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9024",
+  "image": "images/case549/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在构建一幅 2:1 标准等距柱状投影 的写实冬日湖畔黄昏全景图。画面以居中的绝对平直水平线为基准，在视觉正前方聚焦低垂的金色落日、镜面湖水倒影、覆雪木质长椅与对称舒展的枯枝乔木；同时通过从中心向两侧与天顶的平滑光影衰减，让左右边缘自然退让为静谧低频的平缓雪坡与冷灰蓝暮空，兼顾强烈的视觉戏剧性与全景空间的无缝闭环质感。"
+  },
+  "website_published_at": "2026-11-21T23:06:58",
+  "website_updated_at": "2026-11-21T23:10:22",
+  "synced_at": "2026-12-01T04:49:53Z"
+}

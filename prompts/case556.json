@@ -1,0 +1,21 @@
+{
+  "id": "case556",
+  "website_id": 8995,
+  "title": "黄金时刻：360度全景辽阔海洋与落日余晖",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8995",
+  "image": "images/case556/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本组全景提示词专为现代 AI 图像生成模型（如 Flux、GPT Image-2 等）设计，用于生成标准的 2:1 等距柱状投影（Equirectangular）360 度全景纹理 。画面定格于日落黄昏的黄金时刻，以超低视角贴近海面，营造出极致逼真、具有沉浸感与宏大叙事感的无垠海洋空间。"
+  },
+  "website_published_at": "2026-11-07T22:30:22",
+  "website_updated_at": "2026-11-07T22:31:35",
+  "synced_at": "2026-12-01T04:50:37Z"
+}

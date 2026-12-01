@@ -1,0 +1,21 @@
+{
+  "id": "case536",
+  "website_id": 9083,
+  "title": "深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9083",
+  "image": "images/case536/output.jpg",
+  "prompt": {
+    "_raw_prompt": "以深秋高山湖泊为主题，构建一幅宁静而壮丽的山谷自然景观。群山连绵起伏，陡峭山脊间裸露着浅灰色岩石，浓密的深绿色冷杉林沿山坡层层铺展。湖岸两侧点缀着金黄色落叶乔木与绯红色秋日灌木，形成浓郁而自然的季节色彩变化。 清澈的翠绿色湖水宛如一面天然镜子，将远山、森林与斑斓秋色完整映入水中。近处浅水区域隐约可见水底岩石与细碎枯枝，左下方横卧的枯木为画面增添原始野趣。午后暖阳从侧上方斜射而来，点亮金黄树冠与山坡林梢，与背光区域的深邃墨绿形成鲜明对比。 整体呈现高山深谷独有的静谧、清透与辽阔，营造出一处远离尘嚣的深秋自然秘境。"
+  },
+  "website_published_at": "2026-12-01T11:57:04",
+  "website_updated_at": "2026-12-01T11:57:57",
+  "synced_at": "2026-12-01T04:48:30Z"
+}

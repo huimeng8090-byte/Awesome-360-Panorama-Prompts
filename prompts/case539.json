@@ -1,0 +1,21 @@
+{
+  "id": "case539",
+  "website_id": 9070,
+  "title": "晨雾森林 · 象影寻光",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9070",
+  "image": "images/case539/output.jpg",
+  "prompt": {
+    "_raw_prompt": "清晨的原始森林被层层薄雾笼罩，一头雄壮的亚洲象沿着湿润的泥土小径缓缓迎面走来。阳光从森林右上方穿透枝叶，在弥漫的雾气中形成壮观的丁达尔光束。深色树干、青灰色雾气与暖橙色秋叶交织，象身边缘泛起温暖的金色轮廓光，营造出神秘、静谧又充满生命力量的自然森林景象。通过沉浸式360度球形空间构图，展现森林深处的野性之美。"
+  },
+  "website_published_at": "2026-12-01T11:43:41",
+  "website_updated_at": "2026-12-01T11:46:41",
+  "synced_at": "2026-12-01T04:48:52Z"
+}

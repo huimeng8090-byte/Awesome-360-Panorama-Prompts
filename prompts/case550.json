@@ -1,0 +1,21 @@
+{
+  "id": "case550",
+  "website_id": 9019,
+  "title": "梦幻全景：粉紫霞光下的海角孤树",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9019",
+  "image": "images/case550/output.jpg",
+  "prompt": {
+    "_raw_prompt": "(Prompt Introduction) 本图像是一张 360 度 equirectangular 全景图 。其核心视觉元素是一棵孤独的、具有宽阔伞状树冠的树，它独自矗立在一个小土丘上。太阳正处于树干中央，形成一个强烈、明亮的逆光中心，光线和光晕穿过树枝。背景是广阔、平静的海洋。天空是戏剧性的、羽状的粉红色、紫色和洋红色云层，横跨整个穹顶。地平线水平对齐，确保 360 度视角的连续性，没有可见的接缝。整体风格是高饱和度的写实摄影，带有唯美和史诗般的氛围。"
+  },
+  "website_published_at": "2026-11-07T23:15:06",
+  "website_updated_at": "2026-11-07T23:16:05",
+  "synced_at": "2026-12-01T04:49:59Z"
+}

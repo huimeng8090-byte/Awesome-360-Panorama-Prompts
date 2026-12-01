@@ -1,0 +1,21 @@
+{
+  "id": "case553",
+  "website_id": 9007,
+  "title": "金耀古塔：海岸暮色全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9007",
+  "image": "images/case553/output.jpg",
+  "prompt": {
+    "_raw_prompt": "： 这是一个史诗般的 360 度全景等距柱状投影风景摄影， 描绘了一个壮丽的海岸日落。 前景是大面积、纹理清晰且层叠状的海蚀岩石平台，表面布满潮汐池和湿润的反光。左侧的绿色悬崖上高耸着一座古老的石砌瞭望塔。右侧是开阔的海洋，波浪拍岸。天空呈现出戏剧性的冷暖色彩对比：左侧是深蓝和紫色的冷色调云层，右侧是明亮的金黄色和橙色日落。光照是黄昏的柔和光和金色余晖。"
+  },
+  "website_published_at": "2026-11-07T22:57:36",
+  "website_updated_at": "2026-11-07T22:59:27",
+  "synced_at": "2026-12-01T04:50:16Z"
+}

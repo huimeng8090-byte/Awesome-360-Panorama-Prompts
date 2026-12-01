@@ -1,0 +1,21 @@
+{
+  "id": "case544",
+  "website_id": 9048,
+  "title": "黄昏湖湾赭石岩岸与镜面浅滩360度全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9048",
+  "image": "images/case544/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词围绕黄昏时分的湖湾或河口浅滩展开，构建了连续且完整的360度球形全景空间 。画面以左侧低角度暖金夕阳为主光源 ，将右侧风化层状红赭石砂岩、前景灰白干枯分叉树枝、左侧潮湿砾石泥滩与镜面浅水 ，以及远景连续风蚀土崖和稀疏灌丛串联在同一三维环境中 。整体呈现出冷暖交织的黄金时刻光影质感，兼具球形空间闭环衔接与全焦段清晰细节 。"
+  },
+  "website_published_at": "2026-11-24T13:14:27",
+  "website_updated_at": "2026-11-24T13:16:50",
+  "synced_at": "2026-12-01T04:49:24Z"
+}

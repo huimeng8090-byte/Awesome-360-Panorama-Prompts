@@ -1,0 +1,21 @@
+{
+  "id": "case543",
+  "website_id": 9052,
+  "title": "【全景视界】暮光之城：钢铁巨龙的无尽回环",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9052",
+  "image": "images/case543/output.jpg",
+  "prompt": {
+    "_raw_prompt": "这张图片是一个基于真实三维球形环境渲染的360度全景纹理，遵循标准的2:1 Equirectangular投影格式。场景设定在逆光夕阳下的黄昏时分，捕捉了大型钢制桁架过山车垂直回环及其倒挂行驶列车的瞬间。画面核心是一座高耸的过山车结构，其复杂的管状轨道和列车在金色的低位日轮衬托下形成强烈的炭黑剪影，被密集茂密的深色树林环绕。光影处理上强调了强烈的轮廓光（Rim Light），营造出炽烈琥珀橙与深炭黑的高对比氛围。全景实现了左右边缘的无缝水平闭合，顶部天空自然过渡，底部地面延伸真实，确保了空间的连续性和真实感，完全规避了普通广角拼接或二维贴图的视觉特征。"
+  },
+  "website_published_at": "2026-11-24T13:27:28",
+  "website_updated_at": "2026-11-24T13:30:15",
+  "synced_at": "2026-12-01T04:49:18Z"
+}

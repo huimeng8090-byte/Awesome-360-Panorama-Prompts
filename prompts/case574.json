@@ -1,0 +1,21 @@
+{
+  "id": "case574",
+  "website_id": 8901,
+  "title": "360微观视角：晴空下的雏菊花海",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8901",
+  "image": "images/case574/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词用于生成 2:1 比例的 360 度全景图 。采用贴地超低视角，以微观角度展现整片盛开的白色雏菊花海 。画面兼具生机勃勃的绿意与湛蓝通透的天空，适合 VR 场景体验与自然风光展示 。"
+  },
+  "website_published_at": "2026-10-10T23:26:16",
+  "website_updated_at": "2026-10-10T23:27:55",
+  "synced_at": "2026-12-01T04:52:54Z"
+}

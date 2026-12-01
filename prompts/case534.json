@@ -1,0 +1,21 @@
+{
+  "id": "case534",
+  "website_id": 9091,
+  "title": "晨光入林｜金色光束下的深秋森林秘境",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9091",
+  "image": "images/case534/output.jpg",
+  "prompt": {
+    "_raw_prompt": "以晚秋清晨的温带针叶混交林为主题，构建一处被金色晨光与林间薄雾笼罩的静谧森林秘境。 高大的云杉与冷杉错落生长，粗壮的深褐色树干直插苍穹，裸露的落叶树枝与浓密的针叶树冠交织成丰富的森林层次。 清晨的低角度阳光穿过层层树隙，在悬浮的薄雾中形成明亮而立体的金色丁达尔光束。前景由干枯野草、苔藓、落叶、腐朽枝木与风化树桩构成，远处森林逐渐隐入蓝灰色雾气之中。 整体采用暖金色晨光与冷蓝色环境光的强烈对比，营造出真实、自然、静谧且富有空间纵深感的沉浸式森林全景。"
+  },
+  "website_published_at": "2026-12-01T12:05:03",
+  "website_updated_at": "2026-12-01T12:05:03",
+  "synced_at": "2026-12-01T04:48:14Z"
+}

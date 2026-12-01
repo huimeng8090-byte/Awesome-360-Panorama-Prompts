@@ -1,0 +1,21 @@
+{
+  "id": "case537",
+  "website_id": 9079,
+  "title": "晨雾秘境 · 阳光穿透云杉林的原木小径",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9079",
+  "image": "images/case537/output.jpg",
+  "prompt": {
+    "_raw_prompt": "清晨的阳光穿过高耸的温带针叶林，在弥漫的薄雾中形成一道道金色光束。一条由风化原木铺设的泥土台阶小径，从森林前景向幽深的林间缓缓延伸。道路两侧生长着茂密的云杉、黄绿色阔叶灌木与湿润青苔，初秋零星落叶点缀其间。冷绿色的森林暗部与温暖的金色晨光形成鲜明对比，营造出宁静、深邃、清新且富有层次感的森林秘境。"
+  },
+  "website_published_at": "2026-12-01T11:51:53",
+  "website_updated_at": "2026-12-01T11:52:51",
+  "synced_at": "2026-12-01T04:48:37Z"
+}

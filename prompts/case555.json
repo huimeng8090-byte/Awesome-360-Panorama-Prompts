@@ -1,0 +1,21 @@
+{
+  "id": "case555",
+  "website_id": 8999,
+  "title": "360 全景视觉作品：暮色海湾与孤舟",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8999",
+  "image": "images/case555/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为主流 360 度全景生成模型（如 Flux、GPT Image-2）量身打造，采用标准 2:1 等量矩形投影（Equirectangular Projection）格式 。它通过严格的三维球形空间拓扑锁定，将日落时分的壮丽霞光、平静温润的海岸浅滩、连绵起伏的山脉剪影以及水面上的孤舟完美交织，为您呈现沉浸感十足的史诗级自然风光 。"
+  },
+  "website_published_at": "2026-11-07T22:36:04",
+  "website_updated_at": "2026-11-07T22:37:11",
+  "synced_at": "2026-12-01T04:50:31Z"
+}

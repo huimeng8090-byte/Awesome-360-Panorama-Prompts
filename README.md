@@ -11,11 +11,11 @@
 <p align="center">
   <a href="https://www.diysq.com/" target="_blank"><img src="https://img.shields.io/badge/官网-diysq.com-0969da?style=flat-square"></a>
   <a href="https://www.diysq.com/ai360/" target="_blank"><img src="https://img.shields.io/badge/绘图站-AI360全景-1a7f37?style=flat-square"></a>
-  <img src="https://img.shields.io/badge/提示词-520+-8250df?style=flat-square">
+  <img src="https://img.shields.io/badge/提示词-567+-8250df?style=flat-square">
   <img src="https://img.shields.io/badge/分类-16-f778ba?style=flat-square">
 </p>
 
-本仓库收录 **520+** 条 360° 全景图提示词，每条包含完整的结构化 JSON，可直接用于 GPT Image 等模型生成无缝拼接的等距柱状投影（Equirectangular）全景图。
+本仓库收录 **567+** 条 360° 全景图提示词，每条包含完整的结构化 JSON，可直接用于 GPT Image 等模型生成无缝拼接的等距柱状投影（Equirectangular）全景图。
 
 ## ✨ 特性
 
@@ -30,10 +30,10 @@
 
 |  |  |  |
 |---|---|---|
-| <img src="images/case529/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case528/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case527/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> |
-| <img src="images/case526/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case525/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case524/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> |
+| <img src="images/case579/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case578/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case577/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> |
+| <img src="images/case576/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case575/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case574/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> |
 
-<p align="center"><a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/" target="_blank">→ 查看全部 520 条</a></p>
+<p align="center"><a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/" target="_blank">→ 查看全部 567 条</a></p>
 
 ## 📁 目录结构
 
@@ -59,22 +59,23 @@
 
 <p align="center">
 <a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=360%E5%85%A8%E6%99%AF%E8%A7%86%E8%A7%89" target="_blank"><img src="https://img.shields.io/badge/360全景视觉-159-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%99%AF%E5%8C%BA" target="_blank"><img src="https://img.shields.io/badge/景区-99-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=GPT%20Image%202.0" target="_blank"><img src="https://img.shields.io/badge/GPT_Image_2.0-87-8250df?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E8%A1%97%E5%A4%B4" target="_blank"><img src="https://img.shields.io/badge/街头-25-f778ba?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%AE%A2%E5%8E%85" target="_blank"><img src="https://img.shields.io/badge/客厅-23-d2992c?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%A0%91%E6%9E%97" target="_blank"><img src="https://img.shields.io/badge/树林-17-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E4%BA%BA%E7%89%A9" target="_blank"><img src="https://img.shields.io/badge/人物-16-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%8F%92%E7%94%BB" target="_blank"><img src="https://img.shields.io/badge/插画-14-8250df?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E8%8A%B1" target="_blank"><img src="https://img.shields.io/badge/花-12-f778ba?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%B8%B8%E6%88%8F%E5%9C%BA%E6%99%AF" target="_blank"><img src="https://img.shields.io/badge/游戏场景-12-d2992c?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E7%80%91%E5%B8%83" target="_blank"><img src="https://img.shields.io/badge/瀑布-12-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%B5%B7%E5%BA%95%E4%B8%96%E7%95%8C" target="_blank"><img src="https://img.shields.io/badge/海底世界-10-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E7%A7%91%E5%B9%BB%E5%9C%BA%E6%99%AF" target="_blank"><img src="https://img.shields.io/badge/科幻场景-9-8250df?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%99%AF%E5%8C%BA" target="_blank"><img src="https://img.shields.io/badge/景区-115-1a7f37?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=GPT%20Image%202.0" target="_blank"><img src="https://img.shields.io/badge/GPT_Image_2.0-88-8250df?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%A0%91%E6%9E%97" target="_blank"><img src="https://img.shields.io/badge/树林-27-f778ba?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E8%A1%97%E5%A4%B4" target="_blank"><img src="https://img.shields.io/badge/街头-25-d2992c?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%AE%A2%E5%8E%85" target="_blank"><img src="https://img.shields.io/badge/客厅-23-0969da?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E4%BA%BA%E7%89%A9" target="_blank"><img src="https://img.shields.io/badge/人物-19-1a7f37?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E8%8A%B1" target="_blank"><img src="https://img.shields.io/badge/花-18-8250df?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%8F%92%E7%94%BB" target="_blank"><img src="https://img.shields.io/badge/插画-14-f778ba?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E7%A7%91%E5%B9%BB%E5%9C%BA%E6%99%AF" target="_blank"><img src="https://img.shields.io/badge/科幻场景-13-d2992c?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%B8%B8%E6%88%8F%E5%9C%BA%E6%99%AF" target="_blank"><img src="https://img.shields.io/badge/游戏场景-12-0969da?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E7%80%91%E5%B8%83" target="_blank"><img src="https://img.shields.io/badge/瀑布-12-1a7f37?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%B5%B7%E5%BA%95%E4%B8%96%E7%95%8C" target="_blank"><img src="https://img.shields.io/badge/海底世界-10-8250df?style=flat-square"></a>
 <a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E9%85%92%E5%BA%97" target="_blank"><img src="https://img.shields.io/badge/酒店-9-f778ba?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%BB%BA%E7%AD%91" target="_blank"><img src="https://img.shields.io/badge/建筑-6-d2992c?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%8F%A4%E5%BB%BA%E7%AD%91" target="_blank"><img src="https://img.shields.io/badge/古建筑-6-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%8A%A8%E7%89%A9" target="_blank"><img src="https://img.shields.io/badge/动物-4-1a7f37?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%9C%AA%E6%9D%A5%E5%9F%8E%E5%B8%82" target="_blank"><img src="https://img.shields.io/badge/未来城市-7-d2992c?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%BB%BA%E7%AD%91" target="_blank"><img src="https://img.shields.io/badge/建筑-6-0969da?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%8F%A4%E5%BB%BA%E7%AD%91" target="_blank"><img src="https://img.shields.io/badge/古建筑-6-1a7f37?style=flat-square"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%8A%A8%E7%89%A9" target="_blank"><img src="https://img.shields.io/badge/动物-4-8250df?style=flat-square"></a>
 </p>
 
 ## 🔄 自动同步机制

@@ -1,0 +1,21 @@
+{
+  "id": "case560",
+  "website_id": 8964,
+  "title": "星空下的速度与激情：360度全景星空红色跑车视觉解析与提示词架构",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "未来城市",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8964",
+  "image": "images/case560/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词方案专为现代主流 AI 图像生成大模型（如 Flux、GPT Image-2 等）量身定制，严格遵循 360度等距圆柱投影（Equirectangular） 的三维球面拓扑规范 。通过锁定固定虚拟观察节点、实现 0°-360° 水平无缝闭环，并对天顶与地底进行去畸变处理，将宏大深邃的浩瀚星空银河与炽热动感的红色敞篷跑车完美交织，呈现出极具沉浸感与电影级质感的全景视觉大片 。"
+  },
+  "website_published_at": "2026-10-19T23:54:09",
+  "website_updated_at": "2026-10-19T23:55:17",
+  "synced_at": "2026-12-01T04:51:08Z"
+}

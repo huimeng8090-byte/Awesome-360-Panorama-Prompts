@@ -1,0 +1,21 @@
+{
+  "id": "case567",
+  "website_id": 8933,
+  "title": "荒漠旷野与白色穹顶：360度全景自然生态营地空间",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "科幻场景",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8933",
+  "image": "images/case567/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本组 360 度全景生成提示词专为 GPT Image-2、Flux 及 Gemini Image 等主流模型设计，输出标准的 2:1 等量矩形全景纹理（Equirectangular Projection）。画面以苍茫、旷野的橙红色荒漠为底色，巧妙融入现代简约的白色几何穹顶帐篷，通过严格的空间拓扑锁定与极点防畸变规则，呈现出兼具自然粗犷质感与高端生态美学的沉浸式全景虚拟空间。"
+  },
+  "website_published_at": "2026-10-13T15:51:25",
+  "website_updated_at": "2026-10-13T15:52:50",
+  "synced_at": "2026-12-01T04:52:07Z"
+}

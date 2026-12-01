@@ -1,0 +1,21 @@
+{
+  "id": "case569",
+  "website_id": 8925,
+  "title": "风暴海岸上的沉思者",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "人物",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8925",
+  "image": "images/case569/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为2:1全景模型设计，呈现阴云密布下的冷冽海岸线 。画面以站立于老旧防波木桩上的深色大衣男子为视觉核心，结合汹涌海浪、湿润沙滩与低空海鸥，精准重构具备真实深度与无缝拓扑闭合的沉浸式360度空间 。"
+  },
+  "website_published_at": "2026-10-13T15:27:59",
+  "website_updated_at": "2026-10-13T15:29:31",
+  "synced_at": "2026-12-01T04:52:20Z"
+}

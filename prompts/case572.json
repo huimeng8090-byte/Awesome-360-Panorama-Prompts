@@ -1,0 +1,21 @@
+{
+  "id": "case572",
+  "website_id": 8909,
+  "title": "冰雪初绽：雪原中的橙色藏红花 360 度全景视觉",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8909",
+  "image": "images/case572/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词构建了一个基于三维球形空间的 360 度全景雪原场景。画面采用贴地超低视角呈现，核心聚焦于一朵在纯净积雪中破雪而出的鲜艳橙色藏红花花苞；远山、蓝天与灿烂阳光环绕四周，完美实现了水平无缝闭环与极点自然过渡 。"
+  },
+  "website_published_at": "2026-10-10T23:34:30",
+  "website_updated_at": "2026-10-10T23:35:39",
+  "synced_at": "2026-12-01T04:52:38Z"
+}

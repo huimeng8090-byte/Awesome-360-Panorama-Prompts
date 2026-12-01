@@ -1,0 +1,21 @@
+{
+  "id": "case538",
+  "website_id": 9075,
+  "title": "晨雾幽径：温带针叶林360度全景球形空间渲染纹理",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9075",
+  "image": "images/case538/output.jpg",
+  "prompt": {
+    "_raw_prompt": "此全景图像是一个高精度的温带针叶林环境纹理，采用2:1标准Equirectangular投影。场景捕捉了初秋清晨的氛围，弥漫的薄雾中，金色的阳光斜射穿过茂密的针叶树冠，形成清晰的丁达尔光束。一条依地势而上的原木台阶小径作为视觉引导线贯穿画面。左侧区域以透光的年轻云杉为主，右侧则为覆盖青苔的茂密林坡。天空与地面在球形空间内完美闭合，顶部呈现淡暖色微雾天空，底部为潮湿泥土与落叶的自然延续，整体色彩层次丰富，光影对比自然。"
+  },
+  "website_published_at": "2026-12-01T11:48:46",
+  "website_updated_at": "2026-12-01T11:49:38",
+  "synced_at": "2026-12-01T04:48:46Z"
+}

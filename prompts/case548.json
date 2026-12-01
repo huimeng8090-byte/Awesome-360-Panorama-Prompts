@@ -1,0 +1,21 @@
+{
+  "id": "case548",
+  "website_id": 9029,
+  "title": "暮色孤舟与金霞湖影 · 写实黄昏全景图",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "GPT Image 2.0",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9029",
+  "image": "images/case548/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为还原日落黄金时刻的静谧湖泊全景而设计，聚焦低角度湖畔视角。画面以浅滩中静泊的旧木船与青翠水草为前景，中景以镜面湖水与贴水薄雾衔接对岸山峦及红灯高压铁塔，天际线贯穿金橙落日余晖至深邃暮紫的渐层天穹，兼具长曝光般的丝滑水影与写实摄影的细腻质感。 二、"
+  },
+  "website_published_at": "2026-11-21T23:29:16",
+  "website_updated_at": "2026-11-21T23:30:11",
+  "synced_at": "2026-12-01T04:49:47Z"
+}

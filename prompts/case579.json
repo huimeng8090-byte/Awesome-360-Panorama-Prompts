@@ -1,0 +1,21 @@
+{
+  "id": "case579",
+  "website_id": 8728,
+  "title": "晨雾高山云杉林 · 360全景提示词",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8728",
+  "image": "images/case579/output.jpg",
+  "prompt": {
+    "_raw_prompt": "这是一幅以 清晨高山云杉林 为主体的真实三维球形全景场景。浓厚晨雾覆盖山林，柔和漫射光穿透树冠，在深绿针叶之间形成自然的明暗层次。整个空间保持连续的360°球形结构，林带、雾气、天空与地表自然闭合，呈现安静、湿润、空灵的高山清晨氛围。"
+  },
+  "website_published_at": "2026-09-24T22:05:21",
+  "website_updated_at": "2026-09-24T22:11:28",
+  "synced_at": "2026-12-01T04:53:31Z"
+}

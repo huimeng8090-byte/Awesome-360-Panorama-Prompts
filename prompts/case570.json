@@ -1,0 +1,21 @@
+{
+  "id": "case570",
+  "website_id": 8917,
+  "title": "湖畔木台上的雪山倒影",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "人物",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8917",
+  "image": "images/case570/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为 360 度 2:1 全景生成设计，定格了一幅极具沉浸感的阿尔卑斯高山湖泊全景画卷 。以湖畔木质观景台上的坐姿背影为视觉核心，结合清澈镜像水面与雄伟雪山，构建兼具几何对称性与自然通透感的高质感空间 。"
+  },
+  "website_published_at": "2026-10-13T11:57:24",
+  "website_updated_at": "2026-10-13T11:59:52",
+  "synced_at": "2026-12-01T04:52:26Z"
+}

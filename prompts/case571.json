@@ -1,0 +1,21 @@
+{
+  "id": "case571",
+  "website_id": 8913,
+  "title": "落日海岸线：双人余晖下的 360 度全景诗篇",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "人物",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8913",
+  "image": "images/case571/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为 2:1 全景生成设计，精准锁定 360 度等角投影拓扑结构 。通过构建黄昏时分固定低视角的空间节点，完美重现双人并肩并坐海岸码头、远眺城市天际线与拱桥的宏大场景 。融合强逆光金边、拉长影痕与天顶蓝橙渐变，实现无缝闭合的电影级渲染质感 。"
+  },
+  "website_published_at": "2026-10-13T11:37:35",
+  "website_updated_at": "2026-10-13T11:40:04",
+  "synced_at": "2026-12-01T04:52:32Z"
+}

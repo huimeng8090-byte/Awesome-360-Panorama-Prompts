@@ -1,0 +1,21 @@
+{
+  "id": "case554",
+  "website_id": 9003,
+  "title": "暮光之港：日落海滩与停泊旧船的 360 度全景诗意画卷",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9003",
+  "image": "images/case554/output.jpg",
+  "prompt": {
+    "_raw_prompt": "： 这是一幅 基于真实三维球形空间 的 360 度全景渲染纹理（2:1 标准 Equirectangular 投影）。画面捕捉了一个 日落黄昏时刻 的宁静海滨，观察者以低视角虚拟节点站立于细沙滩上。右前方停靠着两艘风化的旧木船，船身材质粗糙有质感。平静的海洋水面反射着壮丽的 火烧云天空 ，金橙色与蓝紫色云层交织，光影对比强烈。画面保持 360 度连续，天顶和地底极点平滑閉合，无任何拼接错误或拍摄设备痕迹。"
+  },
+  "website_published_at": "2026-11-07T22:52:23",
+  "website_updated_at": "2026-11-07T22:54:15",
+  "synced_at": "2026-12-01T04:50:23Z"
+}

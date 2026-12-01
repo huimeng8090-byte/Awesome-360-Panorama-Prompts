@@ -1,0 +1,21 @@
+{
+  "id": "case545",
+  "website_id": 9044,
+  "title": "暮色穿云：逆光双翼机与暗夜针叶林 360 全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9044",
+  "image": "images/case545/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在构建一个连续、无缝的 2:1 标准 Equirectangular 360度全景空间 ，描绘黄昏时分，一架复古双翼单发螺旋桨飞机以剪影姿态低空掠过深邃针叶林的壮阔画面 。整体画面以高反差逆光为核心，炽烈的金橙色暮光穿透厚重的炭褐色阴云缝隙，与下方锯齿状的纯黑松杉林冠形成极具戏剧张力的视觉对撞，完美实现水平 360° 闭环与天地两极的自然球形过渡 。"
+  },
+  "website_published_at": "2026-11-24T13:04:15",
+  "website_updated_at": "2026-11-24T13:05:41",
+  "synced_at": "2026-12-01T04:49:29Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "case541",
+  "website_id": 9061,
+  "title": "晨露微境：360度超低视角湿润苔藓微观世界",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9061",
+  "image": "images/case541/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为生成 2:1 标准等距柱状投影（Equirectangular）360度全景渲染图 设计，构建了一个贴地超低虚拟视角的微观森林生态空间 。画面聚焦于潮湿深褐色树皮基质上繁茂生长的鲜绿与黄褐苔藓垫，以及直立纤细孢子体茎秆顶端凝聚的晶莹球形露珠群 。在多云日间漫射光下，露珠呈现出饱满的表面张力与清晰的内部环境折射 ，背景与天顶过渡为柔和均匀的灰绿至橄榄绿林间漫射光晕 ，整体实现从前到后、从天顶到地底的无缝球形拓扑闭环 。"
+  },
+  "website_published_at": "2026-11-24T14:05:30",
+  "website_updated_at": "2026-11-24T14:06:51",
+  "synced_at": "2026-12-01T04:49:08Z"
+}

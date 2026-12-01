@@ -1,0 +1,21 @@
+{
+  "id": "case558",
+  "website_id": 8972,
+  "title": "绘梦拾光 · 现代奢华商业综合体 360 度全景空间视觉渲染",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "科幻场景",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8972",
+  "image": "images/case558/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本组 360 度全景生成提示词专为 GPT Image-2 / Flux / Gemini Image 等主流模型打造 。通过严密的球面拓扑约束与空间逻辑定义，完美呈现宏伟的挑空中庭、巨型网状玻璃穹顶以及多层现代商业回廊的无缝全景纹理 。 ✨"
+  },
+  "website_published_at": "2026-10-21T23:25:26",
+  "website_updated_at": "2026-10-21T23:26:35",
+  "synced_at": "2026-12-01T04:50:50Z"
+}

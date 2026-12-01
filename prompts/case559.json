@@ -1,0 +1,21 @@
+{
+  "id": "case559",
+  "website_id": 8968,
+  "title": "未来科技感 360 度全景商业中庭穹顶生成指南",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "未来城市",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8968",
+  "image": "images/case559/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本全景生成方案专为主流 AI 图像生成模型（如 Flux、GPT Image-2 等 2:1 全景渲染模型）打造。通过严密的球面拓扑约束，完美模拟真实三维空间的 360 度环视视觉，精准还原现代高科技商业中庭的冷色调金属质感、宏大巨型玻璃穹顶以及充满未来感的发光自动扶梯系统 。 💎"
+  },
+  "website_published_at": "2026-10-21T22:34:06",
+  "website_updated_at": "2026-10-21T22:36:50",
+  "synced_at": "2026-12-01T04:50:57Z"
+}

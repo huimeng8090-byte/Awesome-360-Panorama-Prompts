@@ -1,0 +1,21 @@
+{
+  "id": "case540",
+  "website_id": 9065,
+  "title": "晨雾密林中的独行者：360度全景亚洲象与丁达尔效应光影",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9065",
+  "image": "images/case540/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在构建一个 2:1 标准 Equirectangular 投影的真实三维球形 360 度全景空间 。场景设定在清晨微光下的潮湿阔叶密林中，一头带有乳白色象牙的成年雄性亚洲象正沿着泥土小径迎面走来。画面通过右上方低角度斜射的阳光穿透浓重林间薄雾，形成强烈的丁达尔体积光束，并在空间上实现 0 度至 360 度的无缝闭环拓扑连接，天顶与地底均无摄影设备穿帮或畸变接缝 。"
+  },
+  "website_published_at": "2026-12-01T11:30:40",
+  "website_updated_at": "2026-12-01T11:34:07",
+  "synced_at": "2026-12-01T04:49:03Z"
+}

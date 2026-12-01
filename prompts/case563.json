@@ -1,0 +1,21 @@
+{
+  "id": "case563",
+  "website_id": 8950,
+  "title": "森林微观战场：360度全景乐高星战沉浸式视觉解析",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "未来城市",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8950",
+  "image": "images/case563/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本作品基于三维球形空间 360 度全景渲染技术（2:1 Equirectangular 投影），构建了一个逼真的微距森林战场 。提示词通过严格锁定超低空贴地视角、大光圈微距浅景深以及 0°/360° 水平闭环拓扑约束，将精致的乐高星战克隆人士兵与巨型机械步行机完美融合于温带林地的腐殖质与落叶堆中 。"
+  },
+  "website_published_at": "2026-10-13T17:08:40",
+  "website_updated_at": "2026-10-13T17:11:07",
+  "synced_at": "2026-12-01T04:51:28Z"
+}

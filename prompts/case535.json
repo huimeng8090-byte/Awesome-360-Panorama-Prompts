@@ -1,0 +1,21 @@
+{
+  "id": "case535",
+  "website_id": 9087,
+  "title": "深秋高山翠湖：360 全景自然秘境",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "树林",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9087",
+  "image": "images/case535/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为构建 真实三维球形空间 的 360 度全景渲染纹理而设计。以“1.6m 人眼高度”的固定虚拟节点为观察视角，采用标准的 2:1 Equirectangular（等距柱状）投影 ，完整还原了深秋时节高山深谷中平静翠绿的湖泊与针阔混交林风貌 。提示词严格规范了 0° 至 360° 的水平无缝闭环、天顶极点的平滑天空渐变以及地底水面的自然闭合，彻底摒弃了广角拼接感与摄影设备穿帮，呈现出极具沉浸感的全景自然生态 。"
+  },
+  "website_published_at": "2026-12-01T11:59:57",
+  "website_updated_at": "2026-12-01T12:00:47",
+  "synced_at": "2026-12-01T04:48:22Z"
+}

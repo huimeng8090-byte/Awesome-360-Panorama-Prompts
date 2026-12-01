@@ -1,0 +1,21 @@
+{
+  "id": "case573",
+  "website_id": 8905,
+  "title": "日光倾城：360度逆光波斯菊花海全景",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "花",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8905",
+  "image": "images/case573/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词旨在生成一张基于2:1全景投射的360度波斯菊花海场景 。视角设定为贴地低视角，近景焦点锁定于朵朵逆光透光的粉色波斯菊 。画面融合明媚阳光、金芒轮廓与蔓延至地平线的广袤花海，天顶蓝天白云自然过渡，无缝连接 。"
+  },
+  "website_published_at": "2026-10-10T23:30:33",
+  "website_updated_at": "2026-10-10T23:31:29",
+  "synced_at": "2026-12-01T04:52:47Z"
+}

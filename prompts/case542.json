@@ -1,0 +1,21 @@
+{
+  "id": "case542",
+  "website_id": 9056,
+  "title": "静谧深秋·环湖红叶秘境 360 全景视界",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "景区",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/9056",
+  "image": "images/case542/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本提示词专为生成 无缝全向 360 度球形全景图 （2:1 等距柱状投影）而设计 。画面定格于一个阴天漫射光下的深秋山谷湖泊中心，四周被绯红、橙黄与常绿交织的层叠林海环抱 。通过严格的空间拓扑约束，消除了传统全景拼接中的接缝断层、天空放射状畸变及底部设备穿帮，以极致的冷暖色彩对比与全焦段清晰度，还原置身于静谧秋水之上的沉浸式自然现场 。"
+  },
+  "website_published_at": "2026-11-24T13:53:12",
+  "website_updated_at": "2026-11-24T13:55:14",
+  "synced_at": "2026-12-01T04:49:13Z"
+}

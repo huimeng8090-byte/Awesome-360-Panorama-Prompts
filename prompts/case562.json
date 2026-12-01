@@ -1,0 +1,21 @@
+{
+  "id": "case562",
+  "website_id": 8955,
+  "title": "梵高星空流体光影 360 度全景数字艺术空间",
+  "model": "GPT Image",
+  "style": "写实风格 / Photorealistic",
+  "category": "未来城市",
+  "constraints": [
+    "equirectangular",
+    "seamless",
+    "360 panorama"
+  ],
+  "website_url": "https://www.diysq.com/archives/8955",
+  "image": "images/case562/output.jpg",
+  "prompt": {
+    "_raw_prompt": "本作品基于 ImageDSL 2.0 (图像结构化语言) 规范设计，采用标准 2:1 Equirectangular 投影 。画面刻画了一座沉浸式的户外夜间数字艺术光影公园，以三座错落的几何切面建筑为载体，将高饱和度的梵高风格螺旋星云动态投影与深邃静谧的自然夜空完美交织，实现无缝的 360 度全景空间闭环。"
+  },
+  "website_published_at": "2026-10-19T23:30:54",
+  "website_updated_at": "2026-10-19T23:32:13",
+  "synced_at": "2026-12-01T04:51:22Z"
+}
