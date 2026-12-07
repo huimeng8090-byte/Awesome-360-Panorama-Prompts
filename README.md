@@ -19,10 +19,15 @@ Browse practical prompts and examples for equirectangular 360° scenes.
 
 先看效果，再打开提示词。图片和提示词文件均来自本仓库。
 
-| 案例 579 | 案例 578 | 案例 577 | 案例 576 |
-|:---:|:---:|:---:|:---:|
-| <img src="images/case579/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 579"> | <img src="images/case578/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 578"> | <img src="images/case577/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 577"> | <img src="images/case576/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 576"> |
-| [提示词 JSON](prompts/case579.json) | [提示词 JSON](prompts/case578.json) | [提示词 JSON](prompts/case577.json) | [提示词 JSON](prompts/case576.json) |
+| 579 · 山林晨雾 | 578 · 林间阳光 |
+|:---:|:---:|
+| <img src="images/case579/output.jpg" width="420" height="210" alt="全景案例 579"> | <img src="images/case578/output.jpg" width="420" height="210" alt="全景案例 578"> |
+| [查看提示词 JSON](prompts/case579.json) | [查看提示词 JSON](prompts/case578.json) |
+
+| 577 · 林间落樱 | 576 · 雪滴花原野 |
+|:---:|:---:|
+| <img src="images/case577/output.jpg" width="420" height="210" alt="全景案例 577"> | <img src="images/case576/output.jpg" width="420" height="210" alt="全景案例 576"> |
+| [查看提示词 JSON](prompts/case577.json) | [查看提示词 JSON](prompts/case576.json) |
 
 ## 快速使用
 
@@ -51,23 +56,25 @@ Browse practical prompts and examples for equirectangular 360° scenes.
 
 <table>
 <tr>
-<td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9094"><img src="data/thumbs/case9094.jpg" width="150" alt="晨雾金光·温带针叶混交林 360° 全景渲染" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<td align="center" valign="top" width="50%" style="padding:12px">
+<a href="https://www.diysq.com/archives/9094"><img src="data/thumbs/case9094.jpg" width="420" height="210" alt="晨雾金光·温带针叶混交林 360° 全景渲染" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid #ddd"/></a>
 <br/><strong style="font-size:12px">晨雾金光·温带针叶混交林 360° 全景渲染</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9094">查看原文</a></small>
 </td>
-<td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9091"><img src="data/thumbs/case9091.jpg" width="150" alt="晨光入林｜金色光束下的深秋森林秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<td align="center" valign="top" width="50%" style="padding:12px">
+<a href="https://www.diysq.com/archives/9091"><img src="data/thumbs/case9091.jpg" width="420" height="210" alt="晨光入林｜金色光束下的深秋森林秘境" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid #ddd"/></a>
 <br/><strong style="font-size:12px">晨光入林｜金色光束下的深秋森林秘境</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9091">查看原文</a></small>
 </td>
-<td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9087"><img src="data/thumbs/case9087.jpg" width="150" alt="深秋高山翠湖：360° 全景自然秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%" style="padding:12px">
+<a href="https://www.diysq.com/archives/9087"><img src="data/thumbs/case9087.jpg" width="420" height="210" alt="深秋高山翠湖：360° 全景自然秘境" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid #ddd"/></a>
 <br/><strong style="font-size:12px">深秋高山翠湖：360° 全景自然秘境</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9087">查看原文</a></small>
 </td>
-<td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9083"><img src="data/thumbs/case9083.jpg" width="150" alt="深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<td align="center" valign="top" width="50%" style="padding:12px">
+<a href="https://www.diysq.com/archives/9083"><img src="data/thumbs/case9083.jpg" width="420" height="210" alt="深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid #ddd"/></a>
 <br/><strong style="font-size:12px">深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9083">查看原文</a></small>
 </td>

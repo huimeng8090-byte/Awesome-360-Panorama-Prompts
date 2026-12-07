@@ -254,22 +254,22 @@ def build_block(posts, thumbs, total, fp, local_thumbs=None):
         date = p.get("date", "")[:10]
         thumb = local_thumbs.get(p.get("id"), "") or thumbs.get(p.get("featured_media", 0), "")
 
-        lines.append('<td align="center" valign="top" style="padding:8px">')
+        lines.append('<td align="center" valign="top" width="50%" style="padding:12px">')
         if thumb:
             lines.append(
-                f'<a href="{esc(link)}"><img src="{esc(thumb)}" width="240" height="120" '
-                f'alt="{esc(title)}" style="display:block;width:100%;aspect-ratio:2/1;object-fit:contain;'
-                f'border-radius:8px;border:1px solid #ddd;background:#f6f8fa"/></a>'
+                f'<a href="{esc(link)}"><img src="{esc(thumb)}" width="420" height="210" '
+                f'alt="{esc(title)}" style="display:block;width:100%;height:auto;border-radius:8px;'
+                f'border:1px solid #ddd;background:#f6f8fa"/></a>'
             )
         else:
-            lines.append('<div style="width:180px;height:120px;background:#f0f0f0;border-radius:8px"></div>')
+            lines.append('<div style="width:420px;height:210px;background:#f0f0f0;border-radius:8px">暂无预览图</div>')
         lines.append(f'<br/><strong style="font-size:12px">{esc(title)}</strong>')
         lines.append(f'<br/><small>{date} · <a href="{esc(link)}">查看原文</a></small>')
 
         lines.append("</td>")
 
         count += 1
-        if count % 4 == 0 and count < len(posts):
+        if count % 2 == 0 and count < len(posts):
             lines.append("</tr><tr>")
 
     lines.append("</tr>")
