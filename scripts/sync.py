@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import json
+import html
 import time
 import logging
 import argparse
@@ -159,6 +160,97 @@ def fetch_image_url(media_id: int) -> str | None:
 
 
 # ======================== Prompt 提取 ========================
+def _unwrap_double_brace(raw: str):
+    """
+    处理老版双层伪嵌套格式：
+        {
+          "{
+        "图像元数据": {...},
+        ...
+        }
+        }
+    即外层是 { "{" <真实JSON内容> } }，真实 JSON 被当成一个键的值。
+    剥掉开头 `{\n "{\n` 和末尾多余的 `}`，给内容补回一层 {} 后解析。
+    """
+    t = raw.strip()
+    # 外层形如: { "{" 或 { "3. {"  —— 伪键里是任意前缀 + {
+    m = re.match(r'^\s*\{\s*"[^"\n]*\{\s*', t)
+    if not m:
+        return None
+    inner = t[m.end():].strip().rstrip()
+    # inner 末尾可能是: ... }\n}  或  ... }\n}"\n}
+    # 去掉最外层的 }（及其前的引号），保留真实根对象的 }
+    inner = re.sub(r'\}\s*"\s*\}\s*$', '}', inner)  # }" }  →  }
+    if inner.endswith("}") and inner[:-1].rstrip().endswith("}"):
+        inner = inner[:-1].rstrip()  # 去掉多余的外层 }
+    candidate = "{" + inner
+    candidate = candidate.replace("\u201c", '"').replace("\u201d", '"')
+    for c in (candidate, _repair_json(candidate)):
+        if not c:
+            continue
+        try:
+            obj = json.loads(c)
+            if isinstance(obj, dict) and len(obj) >= 2:
+                return obj
+        except (json.JSONDecodeError, ValueError):
+            continue
+    return None
+
+
+def _extract_json_from_body(content_html: str):
+    """
+    从无 <pre> 块的正文里提取结构化提示词 JSON。
+
+    改版后的正文把提示词本体写成一段花括号文本，但用的是中文全角引号 “”。
+    做法：取文本中最大一段花括号块 → 中文引号转标准引号 → json.loads，
+    失败再用 _repair_json 兜底。成功返回 dict，失败返回 None。
+    """
+    text = html.unescape(re.sub(r"<[^>]+>", "\n", content_html))
+    text = re.sub(r"[ \t]+", " ", text)
+
+    # 括号深度扫描，收集所有顶层 {...} 块（跳过 CSS 等嵌套代码块）
+    chunks = []
+    depth = 0
+    start = -1
+    in_str = False
+    esc = False
+    for i, ch in enumerate(text):
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch in ('"', "\u201c", "\u201d"):
+                in_str = False
+            continue
+        if ch in ('"', "\u201c", "\u201d"):
+            in_str = True
+        elif ch == "{":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0 and start >= 0:
+                chunks.append(text[start:i + 1])
+                start = -1
+
+    # 长块优先（真正的提示词 JSON 通常最大）
+    chunks.sort(key=len, reverse=True)
+    for chunk in chunks:
+        norm = chunk.replace("\u201c", '"').replace("\u201d", '"')
+        for candidate in (norm, _repair_json(norm)):
+            if not candidate:
+                continue
+            try:
+                obj = json.loads(candidate)
+                if isinstance(obj, dict) and len(obj) >= 2:
+                    return obj
+            except (json.JSONDecodeError, ValueError):
+                continue
+    return None
+
+
 def extract_prompt(content_html: str):
     """
     从文章正文 <pre> 块提取 prompt JSON。
@@ -177,7 +269,12 @@ def extract_prompt(content_html: str):
     """
     m = re.search(r"<pre[^>]*>(.*?)</pre>", content_html, re.DOTALL)
     if not m:
-        # 回退：纯文本正文（v3.5.5 改版后新文章无 <pre> 块，只有"提示词简介"文字）
+        # 回退：纯文本正文（改版后新文章无 <pre> 块）
+        # 优先提取正文里的结构化 JSON（提示词本体），中文引号 → 标准引号
+        structured = _extract_json_from_body(content_html)
+        if structured is not None:
+            return structured, json.dumps(structured, ensure_ascii=False)
+
         text = re.sub(r"<[^>]+>", " ", content_html)
         text = re.sub(r"\s+", " ", text).strip()
 
@@ -236,6 +333,16 @@ def extract_prompt(content_html: str):
             return json.loads(fixed), raw
         except json.JSONDecodeError:
             pass
+
+    # 兜底1：双层伪嵌套 { "{" ... } } —— 老版正文包装
+    unwrapped = _unwrap_double_brace(raw)
+    if unwrapped is not None:
+        return unwrapped, raw
+
+    # 兜底2：从 raw 里扫描顶层花括号块逐个解析（兼容混入说明文字的情况）
+    scanned = _extract_json_from_body(raw)
+    if scanned is not None:
+        return scanned, raw
 
     log.warning("JSON 解析失败，保留原始文本")
     return {"_raw_prompt": cleaned[:5000]}, raw
