@@ -425,7 +425,7 @@ function renderGallery(items) {
     return lb-la;
   });
   g.innerHTML = cats.map(cat => {
-    const list = items.filter(x=>x.category===cat).slice(0,2);
+    const list = items.filter(x=>x.category===cat);
     return `<div class="cat-section" id="cat-${cat}">
       <h2>${getEmoji(cat)} ${cat} <span class="cnt">(${list.length} 个案例)</span></h2>
       <div class="gallery-grid">${list.map(it => `
