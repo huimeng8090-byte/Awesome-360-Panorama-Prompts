@@ -43,8 +43,8 @@ jobs:
             python scripts/sync.py
           fi
 
-      - name: Update README stats
-        run: python scripts/update_readme_stats.py
+      - name: Update README latest cases (max 4)
+        run: python scripts/sync_latest.py
 
       - name: Regenerate demo page
         run: |
@@ -55,6 +55,6 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore(sync): 自动同步 DIYSQ 全景图'
-          file_pattern: 'prompts/ images/ .data_cache.json PROMPTS_LIST.md README.md demo.html index.html'
+          file_pattern: 'prompts/ images/ data/ .data_cache.json PROMPTS_LIST.md README.md demo.html index.html'
           commit_user_name: 'huimeng8090-byte'
           commit_user_email: '279894848+huimeng8090-byte@users.noreply.github.com'

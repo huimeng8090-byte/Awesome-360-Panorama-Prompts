@@ -1,133 +1,92 @@
-# 🌍 Awesome 360° Panorama Prompts
+<div align="center">
 
-> 最大的开源 360° 全景图提示词库 · 从 <a href="https://www.diysq.com" target="_blank">DIYSQ.com</a> 自动同步
+# 🌐 360° Panorama Prompts
 
-<p align="center">
-  <a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_点击在线浏览全部提示词-2ea44f?style=for-the-badge" width="400">
-  </a>
-</p>
+**可直接探索、复用的 AI 全景提示词与生成案例。**
+Browse practical prompts and examples for equirectangular 360° scenes.
 
-<p align="center">
-  <a href="https://www.diysq.com/" target="_blank"><img src="https://img.shields.io/badge/官网-diysq.com-0969da?style=flat-square"></a>
-  <a href="https://www.diysq.com/ai360/" target="_blank"><img src="https://img.shields.io/badge/绘图站-AI360全景-1a7f37?style=flat-square"></a>
-  <img src="https://img.shields.io/badge/提示词-567+-8250df?style=flat-square">
-  <img src="https://img.shields.io/badge/分类-16-f778ba?style=flat-square">
-</p>
+[浏览全部案例](PROMPTS_LIST.md) · [在线浏览](https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/) · [网站画廊](https://www.diysq.com/gallery)
 
-本仓库收录 **567+** 条 360° 全景图提示词，每条包含完整的结构化 JSON，可直接用于 GPT Image 等模型生成无缝拼接的等距柱状投影（Equirectangular）全景图。
+![License](https://img.shields.io/badge/license-MIT-2f6f62?style=flat-square)
+![Format](https://img.shields.io/badge/format-JSON-6b7280?style=flat-square)
+![Panorama](https://img.shields.io/badge/360%C2%B0-equirectangular-6b7280?style=flat-square)
 
-## ✨ 特性
-
-- 🤖 **GPT Image 兼容** — 结构化 JSON 格式，直接粘贴即可生成
-- 🥽 **VR Ready** — 标准 2:1 等距柱状投影，支持 Pannellum / Krpano 等全景播放器
-- 📄 **JSON Format** — 全景规范、场景描述、光影氛围、材质细节、负面约束等完整字段
-- 🔄 **自动同步** — GitHub Actions 每天自动从 diysq.com 拉取最新全景图
-- 🖼️ **预览图** — 每条提示词附带生成效果预览
-- 🔍 **在线浏览** — 支持搜索、分类筛选、卡片/列表双视图
-
-## 🖼️ 预览
-
-|  |  |  |
-|---|---|---|
-| <img src="images/case579/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case578/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case577/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> |
-| <img src="images/case576/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case575/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> | <img src="images/case574/output.jpg" height="200" style="object-fit:cover;border-radius:6px;"> |
-
-<p align="center"><a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/" target="_blank">→ 查看全部 567 条</a></p>
-
-## 📁 目录结构
-
-```
-├── prompts/              # 提示词 JSON 文件（case013.json 起）
-├── images/               # 预览图（每条一个目录，含 output.jpg）
-├── scripts/sync.py       # 同步脚本
-├── .github/workflows/    # 自动同步工作流
-├── index.html            # 在线演示页
-├── PROMPTS_LIST.md       # 提示词索引表
-└── README.md
-```
-
-## 🚀 快速开始
-
-1. 访问 <a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/" target="_blank">在线演示页</a>
-2. 按分类浏览或搜索目标场景
-3. 点击「查看 Prompt」复制完整 JSON
-4. 粘贴到 GPT Image 等模型，调整场景变量生成全景图
-5. 导入 Pannellum / Krpano 验证无缝拼接
-
-## 📊 分类统计
-
-<p align="center">
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=360%E5%85%A8%E6%99%AF%E8%A7%86%E8%A7%89" target="_blank"><img src="https://img.shields.io/badge/360全景视觉-159-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%99%AF%E5%8C%BA" target="_blank"><img src="https://img.shields.io/badge/景区-115-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=GPT%20Image%202.0" target="_blank"><img src="https://img.shields.io/badge/GPT_Image_2.0-88-8250df?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%A0%91%E6%9E%97" target="_blank"><img src="https://img.shields.io/badge/树林-27-f778ba?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E8%A1%97%E5%A4%B4" target="_blank"><img src="https://img.shields.io/badge/街头-25-d2992c?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%AE%A2%E5%8E%85" target="_blank"><img src="https://img.shields.io/badge/客厅-23-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E4%BA%BA%E7%89%A9" target="_blank"><img src="https://img.shields.io/badge/人物-19-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E8%8A%B1" target="_blank"><img src="https://img.shields.io/badge/花-18-8250df?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%8F%92%E7%94%BB" target="_blank"><img src="https://img.shields.io/badge/插画-14-f778ba?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E7%A7%91%E5%B9%BB%E5%9C%BA%E6%99%AF" target="_blank"><img src="https://img.shields.io/badge/科幻场景-13-d2992c?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%B8%B8%E6%88%8F%E5%9C%BA%E6%99%AF" target="_blank"><img src="https://img.shields.io/badge/游戏场景-12-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E7%80%91%E5%B8%83" target="_blank"><img src="https://img.shields.io/badge/瀑布-12-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%B5%B7%E5%BA%95%E4%B8%96%E7%95%8C" target="_blank"><img src="https://img.shields.io/badge/海底世界-10-8250df?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E9%85%92%E5%BA%97" target="_blank"><img src="https://img.shields.io/badge/酒店-9-f778ba?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E6%9C%AA%E6%9D%A5%E5%9F%8E%E5%B8%82" target="_blank"><img src="https://img.shields.io/badge/未来城市-7-d2992c?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%BB%BA%E7%AD%91" target="_blank"><img src="https://img.shields.io/badge/建筑-6-0969da?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%8F%A4%E5%BB%BA%E7%AD%91" target="_blank"><img src="https://img.shields.io/badge/古建筑-6-1a7f37?style=flat-square"></a>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/?category=%E5%8A%A8%E7%89%A9" target="_blank"><img src="https://img.shields.io/badge/动物-4-8250df?style=flat-square"></a>
-</p>
-
-## 🔄 自动同步机制
-
-GitHub Actions 每天北京时间 8:00 自动运行：
-
-- 通过 WordPress REST API 拉取 diysq.com 全景分类文章
-- 对比缓存，仅同步新发布或更新的内容（增量同步）
-- 自动压缩预览图至 2048px JPEG
-- 提交并推送到本仓库
-
-**手动触发**：仓库 → Actions → Sync from DIYSQ → Run workflow
-
-## 📝 提示词格式示例
-
-```json
-{
-  "全景规范": {
-    "图片类型": "360度等距长方全景图",
-    "画幅比例": "2:1",
-    "投影方式": "完整球形柱状投影"
-  },
-  "场景描述": "...",
-  "光影氛围": "...",
-  "材质细节": "...",
-  "负面约束": [...]
-}
-```
-
-## 🌐 相关网站
-
-<p align="center">
-  <a href="https://www.diysq.com/" target="_blank">
-    <img src="https://img.shields.io/badge/🏠_DIYsq官网-创意设计资源平台-0969da?style=for-the-badge" width="280">
-  </a>
-  <a href="https://www.diysq.com/ai360/" target="_blank">
-    <img src="https://img.shields.io/badge/🎨_AI360全景绘图站-在线生成360全景图-1a7f37?style=for-the-badge" width="320">
-  </a>
-</p>
-
-### 🏠 DIYsq 官网
-**https://www.diysq.com/**
-
-创意设计资源平台，提供丰富的设计素材、教程和工具，涵盖 AI 绘画、3D 建模、全景图制作等多个领域，是创作者的灵感源泉和工具箱。
-
-### 🎨 AI 360° 全景绘图站
-**https://www.diysq.com/ai360/**
-
-专业的 AI 360° 全景图在线生成平台，支持一键生成等距柱状投影全景图，可直接用于 VR 漫游、虚拟展厅、游戏场景等领域。无需复杂操作，输入描述即可生成无缝拼接的 360° 全景图。
+</div>
 
 ---
 
-## 📄 License
+## 精选案例
 
-MIT
+先看效果，再打开提示词。图片和提示词文件均来自本仓库。
+
+| 案例 579 | 案例 578 | 案例 577 | 案例 576 |
+|:---:|:---:|:---:|:---:|
+| ![全景案例 579](images/case579/output.jpg) | ![全景案例 578](images/case578/output.jpg) | ![全景案例 577](images/case577/output.jpg) | ![全景案例 576](images/case576/output.jpg) |
+| [提示词 JSON](prompts/case579.json) | [提示词 JSON](prompts/case578.json) | [提示词 JSON](prompts/case577.json) | [提示词 JSON](prompts/case576.json) |
+
+## 快速使用
+
+1. 在[完整案例目录](PROMPTS_LIST.md)中挑选场景，或用[在线浏览页](https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/)按分类筛选。
+2. 打开对应 JSON，复制 `prompt` 内容到图像生成工具。
+3. 检查输出是否为 **2:1 等距柱状投影**，并在全景查看器中检查接缝与地平线。
+
+提示词结构会因来源和模型而异；使用前请按目标工具调整字段与参数。
+
+## 项目内容
+
+- `prompts/`：567+ 条案例提示词 JSON
+- `images/`：对应生成图像
+- [完整提示词目录](PROMPTS_LIST.md)：按编号浏览所有案例
+- [全景接缝修复指南](docs/seam-fix.md)：常见问题与处理方法
+
+仓库案例同步自 [DIYSQ.com](https://www.diysq.com)，网站包含更多全景案例与在线画廊。
+
+<!-- AUTO:START -->
+
+### 最近更新
+
+网站新增案例会自动同步到这里。更多内容请浏览[完整案例目录](PROMPTS_LIST.md)或 [DIYSQ.com](https://www.diysq.com/gallery)。
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" valign="top" style="padding:8px">
+<a href="https://www.diysq.com/archives/9094"><img src="https://youpai.diysq.com/2026/12/20261201040925907-300x300.jpg!diysq" width="150" alt="晨雾金光·温带针叶混交林 360° 全景渲染" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<br/><strong style="font-size:12px">晨雾金光·温带针叶混交林 360° 全景渲染</strong>
+<br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9094">查看原文</a></small>
+</td>
+<td align="center" valign="top" style="padding:8px">
+<a href="https://www.diysq.com/archives/9091"><img src="https://youpai.diysq.com/2026/12/20261201040408522-300x300.png!diysq" width="150" alt="晨光入林｜金色光束下的深秋森林秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<br/><strong style="font-size:12px">晨光入林｜金色光束下的深秋森林秘境</strong>
+<br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9091">查看原文</a></small>
+</td>
+<td align="center" valign="top" style="padding:8px">
+<a href="https://www.diysq.com/archives/9087"><img src="https://youpai.diysq.com/2026/12/20261201035938875-300x300.jpg!diysq" width="150" alt="深秋高山翠湖：360° 全景自然秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<br/><strong style="font-size:12px">深秋高山翠湖：360° 全景自然秘境</strong>
+<br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9087">查看原文</a></small>
+</td>
+<td align="center" valign="top" style="padding:8px">
+<a href="https://www.diysq.com/archives/9083"><img src="https://youpai.diysq.com/2026/12/20261201035622617-300x300.png!diysq" width="150" alt="深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<br/><strong style="font-size:12px">深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话</strong>
+<br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9083">查看原文</a></small>
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- SYNC-FP: b2579bf3805ba28e -->
+*更新于 2026-12-07 10:49 UTC+8 · 共 4 条*
+
+<!-- AUTO:END -->
+
+网站新增案例由 GitHub Actions 每日同步，此处最多展示 4 条；更多内容请浏览[完整案例目录](PROMPTS_LIST.md)或 [DIYSQ.com 画廊](https://www.diysq.com/gallery)。
+
+## 参与贡献
+
+欢迎提交新案例、修正提示词或改进文档。请先阅读[贡献指南](CONTRIBUTING.md)。
+
+## License
+
+[MIT](LICENSE)
