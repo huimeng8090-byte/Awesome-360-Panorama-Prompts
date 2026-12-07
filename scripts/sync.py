@@ -428,7 +428,7 @@ def detect_model(prompt_dict: dict, title: str, categories: list) -> str:
 
 # ======================== 图片处理 ========================
 def download_and_compress_image(image_url: str, dest_path: Path) -> bool:
-    """下载图片，压缩为 2048px 宽 JPG，保存到 dest_path。"""
+    """下载图片，居中裁切为精确 2:1 后压缩为 JPG。"""
     headers = {"User-Agent": USER_AGENT, "Referer": WP_BASE + "/"}
     try:
         r = requests.get(image_url, headers=headers, timeout=60)
@@ -445,6 +445,18 @@ def download_and_compress_image(image_url: str, dest_path: Path) -> bool:
             img = bg
         elif img.mode != "RGB":
             img = img.convert("RGB")
+        # 全景展示统一为 2:1。超宽图裁切左右，偏高图裁切上下，避免拉伸画面。
+        target_ratio = 2.0
+        ratio = img.width / img.height
+        if ratio > target_ratio:
+            crop_width = int(round(img.height * target_ratio))
+            left = (img.width - crop_width) // 2
+            img = img.crop((left, 0, left + crop_width, img.height))
+        elif ratio < target_ratio:
+            crop_height = int(round(img.width / target_ratio))
+            top = (img.height - crop_height) // 2
+            img = img.crop((0, top, img.width, top + crop_height))
+
         # 等比缩放
         if img.width > MAX_IMAGE_WIDTH:
             ratio = MAX_IMAGE_WIDTH / img.width

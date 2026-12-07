@@ -30,6 +30,8 @@ import urllib.request
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
+from io import BytesIO
+from PIL import Image
 
 SITE = "https://www.diysq.com"
 API = SITE + "/wp-json/wp/v2"
@@ -140,8 +142,20 @@ def download_thumb(post_id, url):
             raw = resp.read()
         if not raw:
             return ""
-        with open(dest, "wb") as f:
-            f.write(raw)
+        # 统一缩略图为精确 2:1，裁切居中，避免 GitHub README 卡片比例不一。
+        with Image.open(BytesIO(raw)) as source:
+            image = source.convert("RGB")
+            target_ratio = 2.0
+            ratio = image.width / image.height
+            if ratio > target_ratio:
+                crop_width = int(round(image.height * target_ratio))
+                left = (image.width - crop_width) // 2
+                image = image.crop((left, 0, left + crop_width, image.height))
+            elif ratio < target_ratio:
+                crop_height = int(round(image.width / target_ratio))
+                top = (image.height - crop_height) // 2
+                image = image.crop((0, top, image.width, top + crop_height))
+            image.save(dest, "JPEG", quality=88, optimize=True)
         # URL/仓库路径统一用正斜杠，避免 Windows 反斜杠在 GitHub 上失效
         return f"data/thumbs/case{post_id}.jpg"
     except Exception as e:
@@ -243,8 +257,9 @@ def build_block(posts, thumbs, total, fp, local_thumbs=None):
         lines.append('<td align="center" valign="top" style="padding:8px">')
         if thumb:
             lines.append(
-                f'<a href="{esc(link)}"><img src="{esc(thumb)}" width="150" '
-                f'alt="{esc(title)}" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>'
+                f'<a href="{esc(link)}"><img src="{esc(thumb)}" width="240" height="120" '
+                f'alt="{esc(title)}" style="display:block;width:100%;aspect-ratio:2/1;object-fit:contain;'
+                f'border-radius:8px;border:1px solid #ddd;background:#f6f8fa"/></a>'
             )
         else:
             lines.append('<div style="width:180px;height:120px;background:#f0f0f0;border-radius:8px"></div>')

@@ -132,6 +132,9 @@ git -c user.name='huimeng8090-byte' \
 # 6) 核对作者再推
 git log -1 --pretty=format:'%h | author: %an <%ae> | committer: %cn <%ce>'
 git push origin main
+# 如报 schannel: failed to receive handshake，说明 Git 代理端口与环境代理不一致。
+# 先 hostname/env 查代理端口，再临时覆盖（不动全局配置）：
+# git -c http.proxy=http://127.0.0.1:61411 -c https.proxy=http://127.0.0.1:61411 push origin main
 ```
 
 ### 5.2 查询实时运行状态(别信网页)

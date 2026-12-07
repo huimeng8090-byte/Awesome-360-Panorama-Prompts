@@ -21,7 +21,7 @@ Browse practical prompts and examples for equirectangular 360° scenes.
 
 | 案例 579 | 案例 578 | 案例 577 | 案例 576 |
 |:---:|:---:|:---:|:---:|
-| ![全景案例 579](images/case579/output.jpg) | ![全景案例 578](images/case578/output.jpg) | ![全景案例 577](images/case577/output.jpg) | ![全景案例 576](images/case576/output.jpg) |
+| <img src="images/case579/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 579"> | <img src="images/case578/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 578"> | <img src="images/case577/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 577"> | <img src="images/case576/output.jpg" width="100%" style="aspect-ratio:2/1;object-fit:contain" alt="全景案例 576"> |
 | [提示词 JSON](prompts/case579.json) | [提示词 JSON](prompts/case578.json) | [提示词 JSON](prompts/case577.json) | [提示词 JSON](prompts/case576.json) |
 
 ## 快速使用
