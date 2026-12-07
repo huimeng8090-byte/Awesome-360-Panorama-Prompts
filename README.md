@@ -1,50 +1,56 @@
 <div align="center">
 
-# 🌐 360° Panorama Prompts
+<p><sub>FIELD NOTES&nbsp; / &nbsp;360° AI PANORAMA ATLAS</sub></p>
 
-**可直接探索、复用的 AI 全景提示词与生成案例。**
-Browse practical prompts and examples for equirectangular 360° scenes.
+# 把世界，展开。
 
-[浏览全部案例](PROMPTS_LIST.md) · [在线浏览](https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/) · [网站画廊](https://www.diysq.com/gallery)
+### 360° 全景提示词与生成案例
 
-![License](https://img.shields.io/badge/license-MIT-2f6f62?style=flat-square)
-![Format](https://img.shields.io/badge/format-JSON-6b7280?style=flat-square)
-![Panorama](https://img.shields.io/badge/360%C2%B0-equirectangular-6b7280?style=flat-square)
+从真实案例出发，探索可复用的全景提示词。浏览图像、查看 JSON，并在全景画廊中旋转观察每个空间。
+
+<p>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/"><strong>进入 360° 全景画廊 →</strong></a>
+&nbsp; · &nbsp;
+<a href="PROMPTS_LIST.md">浏览全部提示词</a>
+</p>
+
+</div>
+
+<p align="center">
+<img src="images/case579/output.jpg" width="960" height="480" alt="晨雾高山云杉林 360° 全景" style="width:100%;height:auto">
+</p>
+
+<div align="center">
+
+**567+ 个案例** &nbsp; · &nbsp; **2:1 等距柱状全景** &nbsp; · &nbsp; **可查看完整提示词**
 
 </div>
 
 ---
 
-## 精选案例
-
-先看效果，再打开提示词。图片和提示词文件均来自本仓库。
+## 从这里开始
 
 | 579 · 山林晨雾 | 578 · 林间阳光 |
 |:---:|:---:|
-| <img src="images/case579/output.jpg" width="420" height="210" alt="全景案例 579"> | <img src="images/case578/output.jpg" width="420" height="210" alt="全景案例 578"> |
+| <img src="images/case579/output.jpg" width="420" height="210" alt="山林晨雾全景"> | <img src="images/case578/output.jpg" width="420" height="210" alt="林间阳光全景"> |
 | [查看提示词 JSON](prompts/case579.json) | [查看提示词 JSON](prompts/case578.json) |
 
 | 577 · 林间落樱 | 576 · 雪滴花原野 |
 |:---:|:---:|
-| <img src="images/case577/output.jpg" width="420" height="210" alt="全景案例 577"> | <img src="images/case576/output.jpg" width="420" height="210" alt="全景案例 576"> |
+| <img src="images/case577/output.jpg" width="420" height="210" alt="林间落樱全景"> | <img src="images/case576/output.jpg" width="420" height="210" alt="雪滴花原野全景"> |
 | [查看提示词 JSON](prompts/case577.json) | [查看提示词 JSON](prompts/case576.json) |
 
-## 快速使用
+## 三步使用
 
-1. 在[完整案例目录](PROMPTS_LIST.md)中挑选场景，或用[在线浏览页](https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/)按分类筛选。
-2. 打开对应 JSON，复制 `prompt` 内容到图像生成工具。
-3. 检查输出是否为 **2:1 等距柱状投影**，并在全景查看器中检查接缝与地平线。
+1. 在[完整案例目录](PROMPTS_LIST.md)选择场景，或打开[在线画廊](https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/)搜索筛选。
+2. 打开案例 JSON，复制 `prompt` 内容到图像生成工具。
+3. 在全景播放器中检查接缝、地平线和空间连续性。
 
-提示词结构会因来源和模型而异；使用前请按目标工具调整字段与参数。
+提示词结构因来源和模型而异，使用时按目标工具调整字段与参数。
 
-## 项目内容
+## 案例与更新
 
-- `prompts/`：567+ 条案例提示词 JSON
-- `images/`：对应生成图像
-- [完整提示词目录](PROMPTS_LIST.md)：按编号浏览所有案例
-- [全景接缝修复指南](docs/seam-fix.md)：常见问题与处理方法
-
-仓库案例同步自 [DIYSQ.com](https://www.diysq.com)，网站包含更多全景案例与在线画廊。
+案例提示词保存在 `prompts/`，图片保存在 `images/`；网站新增内容每天自动同步。精选案例每张图按 **2:1** 展示，点击上方画廊可拖动旋转并缩放查看。
 
 <!-- AUTO:START -->
 
@@ -88,12 +94,10 @@ Browse practical prompts and examples for equirectangular 360° scenes.
 
 <!-- AUTO:END -->
 
-网站新增案例由 GitHub Actions 每日同步，此处最多展示 4 条；更多内容请浏览[完整案例目录](PROMPTS_LIST.md)或 [DIYSQ.com 画廊](https://www.diysq.com/gallery)。
+---
 
-## 参与贡献
+<div align="center">
 
-欢迎提交新案例、修正提示词或改进文档。请先阅读[贡献指南](CONTRIBUTING.md)。
+[在线全景画廊](https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/)&nbsp; · &nbsp;[DIYSQ.com](https://www.diysq.com/gallery)&nbsp; · &nbsp;[贡献指南](CONTRIBUTING.md)&nbsp; · &nbsp;[MIT License](LICENSE)
 
-## License
-
-[MIT](LICENSE)
+</div>
