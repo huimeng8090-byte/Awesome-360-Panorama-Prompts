@@ -1,17 +1,18 @@
 <div align="center">
 
-<p><sub>FIELD NOTES&nbsp; / &nbsp;360° AI PANORAMA ATLAS</sub></p>
+<p><strong>360° PANORAMA PROMPT ATLAS</strong></p>
 
-# 把世界，展开。
+# 🌐 360° 全景提示词图鉴
 
-### 360° 全景提示词与生成案例
+### 把世界，展开。
 
-从真实案例出发，探索可复用的全景提示词。浏览图像、查看 JSON，并在全景画廊中旋转观察每个空间。
+从真实案例出发，探索可复用的全景提示词。浏览生成图、查看 JSON，并进入全景画廊旋转观察每个空间。
 
 <p>
-<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/"><strong>进入 360° 全景画廊 →</strong></a>
-&nbsp; · &nbsp;
-<a href="PROMPTS_LIST.md">浏览全部提示词</a>
+<a href="https://www.diysq.com/"><img src="https://img.shields.io/badge/进入主站-DIYSQ.com-52683D?style=for-the-badge" alt="进入 DIYSQ 主站"></a>
+<a href="https://www.diysq.com/ai360/"><img src="https://img.shields.io/badge/AI_360°-在线全景工具-B17A4A?style=for-the-badge" alt="AI 360 全景工具"></a>
+<a href="https://huimeng8090-byte.github.io/Awesome-360-Panorama-Prompts/"><img src="https://img.shields.io/badge/浏览-360°_全景画廊-596D3F?style=for-the-badge" alt="浏览 360 全景画廊"></a>
+<a href="PROMPTS_LIST.md"><img src="https://img.shields.io/badge/查看-全部提示词-777568?style=for-the-badge" alt="全部提示词"></a>
 </p>
 
 </div>
