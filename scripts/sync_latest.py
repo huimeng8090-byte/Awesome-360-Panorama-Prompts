@@ -119,6 +119,47 @@ def fetch_thumbs_concurrent(media_ids):
     return result
 
 
+def download_thumb(post_id, url):
+    """把远程缩略图下载到本地 data/thumbs/case<post_id>.jpg。
+
+    又拍云有防盗链，GitHub camo 代理取图时会 403 显示破图，
+    因此带 diysq.com referer 抓原图落地，README 引用本地文件。
+    成功返回仓库内相对路径，失败返回空串。
+    """
+    if not url:
+        return ""
+    dest_dir = os.path.join("data", "thumbs")
+    os.makedirs(dest_dir, exist_ok=True)
+    dest = os.path.join(dest_dir, f"case{post_id}.jpg")
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0",
+            "Referer": SITE + "/",
+        })
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            raw = resp.read()
+        if not raw:
+            return ""
+        with open(dest, "wb") as f:
+            f.write(raw)
+        # URL/仓库路径统一用正斜杠，避免 Windows 反斜杠在 GitHub 上失效
+        return f"data/thumbs/case{post_id}.jpg"
+    except Exception as e:
+        print(f"WARN: 缩略图落地失败 case{post_id}: {e}", file=sys.stderr)
+        return ""
+
+
+def download_thumbs(posts, thumbs):
+    """返回 {post_id: 本地相对路径}，供 build_block 引用。"""
+    local = {}
+    for p in posts:
+        pid = p.get("id")
+        url = thumbs.get(p.get("featured_media", 0), "")
+        if pid and url:
+            local[pid] = download_thumb(pid, url)
+    return local
+
+
 # ---------- 工具函数 ----------
 
 def clean_title(h):
@@ -178,8 +219,9 @@ def save_data(posts, thumbs, total, fp):
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
 
-def build_block(posts, thumbs, total, fp):
-    """生成自动区块 Markdown/HTML。"""
+def build_block(posts, thumbs, total, fp, local_thumbs=None):
+    """生成自动区块 Markdown/HTML。图片优先用已落地到本地的缩略图。"""
+    local_thumbs = local_thumbs or {}
     lines = []
     lines.append("### 最近更新")
     lines.append("")
@@ -196,7 +238,7 @@ def build_block(posts, thumbs, total, fp):
         title = clean_title(p.get("title", {}).get("rendered", ""))
         link = p.get("link", "")
         date = p.get("date", "")[:10]
-        thumb = thumbs.get(p.get("featured_media", 0), "")
+        thumb = local_thumbs.get(p.get("id"), "") or thumbs.get(p.get("featured_media", 0), "")
 
         lines.append('<td align="center" valign="top" style="padding:8px">')
         if thumb:
@@ -251,6 +293,11 @@ def main():
     ok = sum(1 for v in thumbs.values() if v)
     print(f"✅ 缩略图抓取完成：{ok}/{len(media_ids)} 成功")
 
+    # 2b. 缩略图落地到本地（绕开又拍云防盗链，避免 GitHub camo 代理 403 破图）
+    local_thumbs = download_thumbs(posts, thumbs)
+    ok_local = sum(1 for v in local_thumbs.values() if v)
+    print(f"✅ 缩略图本地落地：{ok_local}/{len(posts)} 成功")
+
     # 3. 指纹去重
     fp = compute_fingerprint(posts, total)
     prev_fp = load_prev_fp()
@@ -258,7 +305,7 @@ def main():
         print("ℹ️ 网站数据无变化（指纹一致），跳过更新，避免空提交")
         return
 
-    block = build_block(posts, thumbs, total, fp)
+    block = build_block(posts, thumbs, total, fp, local_thumbs)
 
     if dry_run:
         print("\n===== DRY RUN 预览 =====\n")

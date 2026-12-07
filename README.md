@@ -52,22 +52,22 @@ Browse practical prompts and examples for equirectangular 360° scenes.
 <table>
 <tr>
 <td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9094"><img src="https://youpai.diysq.com/2026/12/20261201040925907-300x300.jpg!diysq" width="150" alt="晨雾金光·温带针叶混交林 360° 全景渲染" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<a href="https://www.diysq.com/archives/9094"><img src="data/thumbs/case9094.jpg" width="150" alt="晨雾金光·温带针叶混交林 360° 全景渲染" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
 <br/><strong style="font-size:12px">晨雾金光·温带针叶混交林 360° 全景渲染</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9094">查看原文</a></small>
 </td>
 <td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9091"><img src="https://youpai.diysq.com/2026/12/20261201040408522-300x300.png!diysq" width="150" alt="晨光入林｜金色光束下的深秋森林秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<a href="https://www.diysq.com/archives/9091"><img src="data/thumbs/case9091.jpg" width="150" alt="晨光入林｜金色光束下的深秋森林秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
 <br/><strong style="font-size:12px">晨光入林｜金色光束下的深秋森林秘境</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9091">查看原文</a></small>
 </td>
 <td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9087"><img src="https://youpai.diysq.com/2026/12/20261201035938875-300x300.jpg!diysq" width="150" alt="深秋高山翠湖：360° 全景自然秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<a href="https://www.diysq.com/archives/9087"><img src="data/thumbs/case9087.jpg" width="150" alt="深秋高山翠湖：360° 全景自然秘境" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
 <br/><strong style="font-size:12px">深秋高山翠湖：360° 全景自然秘境</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9087">查看原文</a></small>
 </td>
 <td align="center" valign="top" style="padding:8px">
-<a href="https://www.diysq.com/archives/9083"><img src="https://youpai.diysq.com/2026/12/20261201035622617-300x300.png!diysq" width="150" alt="深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
+<a href="https://www.diysq.com/archives/9083"><img src="data/thumbs/case9083.jpg" width="150" alt="深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话" style="border-radius:8px;border:1px solid #ddd;max-width:100%"/></a>
 <br/><strong style="font-size:12px">深秋秘境 · 翠湖映金山｜藏在群山之间的秋日童话</strong>
 <br/><small>2026-12-01 · <a href="https://www.diysq.com/archives/9083">查看原文</a></small>
 </td>
@@ -77,7 +77,7 @@ Browse practical prompts and examples for equirectangular 360° scenes.
 </div>
 
 <!-- SYNC-FP: b2579bf3805ba28e -->
-*更新于 2026-12-07 10:49 UTC+8 · 共 4 条*
+*更新于 2026-12-07 10:58 UTC+8 · 共 4 条*
 
 <!-- AUTO:END -->
 

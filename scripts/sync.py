@@ -557,15 +557,15 @@ def generate_prompts_list(cache: dict):
                     title = cid
                 items[cid] = (title, "")
 
-    # 确定图片扩展名
+    # 确定图片扩展名；没有任何图片文件时扩展名置空，避免生成失效预览链接
     for cid in list(items.keys()):
         title, _ = items[cid]
         img_base = IMAGES_DIR / cid
-        ext = ".jpg"
-        if (img_base / "output.png").exists():
-            ext = ".png"
-        elif (img_base / "output.jpg").exists():
+        ext = ""
+        if (img_base / "output.jpg").exists():
             ext = ".jpg"
+        elif (img_base / "output.png").exists():
+            ext = ".png"
         elif (img_base / "output.jpeg").exists():
             ext = ".jpeg"
         items[cid] = (title, ext)
@@ -581,9 +581,10 @@ def generate_prompts_list(cache: dict):
     ]
     for cid, (title, ext) in sorted_items:
         safe_title = title.replace("|", "\\|")[:60]
+        preview = f"[预览](images/{cid}/output{ext})" if ext else "暂无预览图"
         lines.append(
             f"| {cid} | {safe_title} | [查看](prompts/{cid}.json) "
-            f"| [预览](images/{cid}/output{ext}) |"
+            f"| {preview} |"
         )
 
     with open(PROMPTS_LIST_FILE, "w", encoding="utf-8") as f:

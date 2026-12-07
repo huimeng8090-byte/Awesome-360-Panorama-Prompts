@@ -448,7 +448,7 @@
 | case454 | 高山草甸的野花与虹光 | [查看](prompts/case454.json) | [预览](images/case454/output.jpg) |
 | case455 | 河畔的多彩小镇 | [查看](prompts/case455.json) | [预览](images/case455/output.jpg) |
 | case456 | 平静湖泊全景，倒映着雪山与多云天空 | [查看](prompts/case456.json) | [预览](images/case456/output.jpg) |
-| case457 | 雨林深处的失落古文明石殿遗迹全景 | [查看](prompts/case457.json) | [预览](images/case457/output.jpg) |
+| case457 | 雨林深处的失落古文明石殿遗迹全景 | [查看](prompts/case457.json) | 暂无预览图 |
 | case458 | 暮色海岸灯塔 | [查看](prompts/case458.json) | [预览](images/case458/output.jpg) |
 | case459 | 秋日石灰岩山谷 | [查看](prompts/case459.json) | [预览](images/case459/output.jpg) |
 | case460 | 云岭秋收·金色稻田谷地 | [查看](prompts/case460.json) | [预览](images/case460/output.jpg) |
@@ -521,9 +521,9 @@
 | case527 | 360度火山湿地全景：大海与天空的交界 | [查看](prompts/case527.json) | [预览](images/case527/output.jpg) |
 | case528 | 暮光遗迹：全景火山口与石像群 360 全景图 | [查看](prompts/case528.json) | [预览](images/case528/output.jpg) |
 | case529 | 蔚蓝之境：360热带环礁高空全景 | [查看](prompts/case529.json) | [预览](images/case529/output.jpg) |
-| case530 | 【360全景】日光花丛与微观斑蝶 | [查看](prompts/case530.json) | [预览](images/case530/output.jpg) |
+| case530 | 【360全景】日光花丛与微观斑蝶 | [查看](prompts/case530.json) | 暂无预览图 |
 | case531 | 【360全景】山巅朝阳与孤独旅人 | [查看](prompts/case531.json) | [预览](images/case531/output.jpg) |
-| case532 | 360沉浸式马鞭草花海微观全景 | [查看](prompts/case532.json) | [预览](images/case532/output.jpg) |
+| case532 | 360沉浸式马鞭草花海微观全景 | [查看](prompts/case532.json) | 暂无预览图 |
 | case533 | 晨雾金光·温带针叶混交林 360 全景渲染 | [查看](prompts/case533.json) | [预览](images/case533/output.jpg) |
 | case534 | 晨光入林｜金色光束下的深秋森林秘境 | [查看](prompts/case534.json) | [预览](images/case534/output.jpg) |
 | case535 | 深秋高山翠湖：360 全景自然秘境 | [查看](prompts/case535.json) | [预览](images/case535/output.jpg) |
